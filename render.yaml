@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: express-connection-test
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: python -m py_compile app.py
+    startCommand: python app.py
+    healthCheckPath: /healthz
